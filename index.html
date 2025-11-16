@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>KES - SY.BCA Students & Faculties</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet"/>
+
+<script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body class="bg-gray-100">
+
+<div class="p-5">
+<h1 class="text-3xl font-bold mb-4">KES - SY.BCA Students & Faculties</h1>
+
+<div id="userList">loading..</div>
+
+</div>
+
+
+<script id="user-template" type="text/x-handlebars-template">
+
+<div class="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+
+{{#each users}}
+
+<div class="bg-white p-4 border rounded shadow">
+
+<h2 class="text-lg font-semibold">{{name}}</h2>
+
+<p class="text-gray-600 text-sm">{{email}}</p>
+
+<span class="bg-gray-300 text-gray-700 px-2 py-1 inline-block mt-2 rounded">
+    {{this.role}}
+</span>
+
+
+</div>
+
+{{/each}}
+
+</div>
+
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

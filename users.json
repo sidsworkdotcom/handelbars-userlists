@@ -1,0 +1,10 @@
+{
+"users":[
+{"name":"Siddhesh Gupta","email":"sid@kes.student.com","role":"Student"},
+{"role":"Student","name":"Sahil Poojari","email":"Sahil@kes.student.com"},
+{"role":"Student","name":"Jay Parmar","email":"Jay@kes.student.com"},
+{"name":"Robin Dubey","email":"robindubey@kes.com","role":"Faculty"},
+{"email":"Manish@kes.com","name":"Manish Singh","role":"HOD"},
+{"role":"Vice Principal","email":"Vishu@kes.com","name":"Vishesh Shrivastav"}
+]
+}
